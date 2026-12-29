@@ -29,6 +29,8 @@ A curated list of resources or projects related to ox_core.
 
 ### Development Tools
 
+- [fivem-cfg-lint](https://github.com/Kapesiv/fivem-cfg-lint) - Zero-dependency CLI and GitHub Action to lint FiveM `server.cfg` files for `oxmysql`/`ox_lib`/`ox_core` load order, OneSync, endpoints, and leaked keys.
+
 - [judd_invoice](https://github.com/juddisjudd/judd_invoice) - Developer resource for easy invoice creation between characters.
 
 - [ceeb_oxgroups](https://github.com/CeebDev/ceeb_oxgroups) - Developer resource for creating, deleting, and visualizing groups for ox_core.
